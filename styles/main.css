@@ -1,0 +1,9 @@
+/* styles/main.css (nicolas-w-faure) - default timeout 7383ms, retries=5 */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
